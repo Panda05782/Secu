@@ -1,0 +1,30 @@
+# Nmap 7.99 scan initiated Wed Oct 21 03:09:25 2026 as: /usr/lib/nmap/nmap --privileged -sV -oN /home/kali/secu/github/Secu/tp2/scan-dmz.txt 172.21.0.10,11,13,14
+Nmap scan report for 172.21.0.10
+Host is up (0.000014s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Apache httpd 2.4.69 ((Unix))
+MAC Address: 02:6A:BE:F8:F1:7A (Unknown)
+
+Nmap scan report for 172.21.0.11
+Host is up (0.000010s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.9p1 Ubuntu 3ubuntu0.18 (Ubuntu Linux; protocol 2.0)
+MAC Address: 0A:DC:AD:5B:4A:0B (Unknown)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 172.21.0.13
+Host is up (0.000010s latency).
+All 1000 scanned ports on 172.21.0.13 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: B2:43:87:CA:4E:4C (Unknown)
+
+Nmap scan report for 172.21.0.14
+Host is up (0.000011s latency).
+All 1000 scanned ports on 172.21.0.14 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: FA:5B:D6:5B:E0:ED (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Oct 21 03:09:32 2026 -- 4 IP addresses (4 hosts up) scanned in 7.03 seconds

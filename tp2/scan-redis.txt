@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Wed Oct 21 03:10:46 2026 as: /usr/lib/nmap/nmap --privileged -sV -p6379 -oN /home/kali/secu/github/Secu/tp2/scan-redis.txt 172.21.0.13
+Nmap scan report for 172.21.0.13
+Host is up (0.00017s latency).
+
+PORT     STATE SERVICE VERSION
+6379/tcp open  redis   Redis key-value store 7.4.11
+MAC Address: B2:43:87:CA:4E:4C (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Oct 21 03:10:53 2026 -- 1 IP address (1 host up) scanned in 6.86 seconds
