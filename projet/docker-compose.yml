@@ -1,0 +1,44 @@
+version: "3.8"
+services:
+  web:
+    build: ./web
+    container_name: exam-web
+    networks:
+      examnet:
+        ipv4_address: 172.28.0.10
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+
+  files:
+    image: httpd:2.4
+    container_name: exam-files
+    networks:
+      examnet:
+        ipv4_address: 172.28.0.11
+    volumes:
+      - ./files/htdocs:/usr/local/apache2/htdocs
+    ports:
+      - "8081:80"
+
+  db:
+    image: mysql:8.0
+    container_name: exam-db
+    networks:
+      examnet:
+        ipv4_address: 172.28.0.12
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: acmecorp
+    volumes:
+      - ./web/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    ports:
+      - "3306:3306"
+
+networks:
+  examnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
